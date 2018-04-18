@@ -1,3 +1,4 @@
 Welcome to the Floaty wiki!
 
-The paypal link is broken. Figured I'd contribute, esp since I'm interested in a 'fan out' display, instead of a display where the icons are only available vertically. Thanks.
+# Issues
+* The paypal link is broken. Figured I'd contribute, esp since I'm interested in a 'fan out' display, instead of a display where the icons are only available vertically. Thanks.
